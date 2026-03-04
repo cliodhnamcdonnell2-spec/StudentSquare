@@ -1,0 +1,115 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <title>The Student Square | Campus Events & Ticket Booking</title>
+  <meta name="description" content="The Student Square is your one-stop platform for discovering and booking tickets for college events. Built by students, for students.">
+  <meta name="keywords" content="college events, student events, campus tickets, buy tickets, student life">
+  <meta name="author" content="The Student Square">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <link rel="icon" type="image/png" href="studentsquarelogo.png">
+  <link rel="stylesheet" href="style.css">
+  
+  <style>
+    body { background-color: #EDE9FE; color: #000000; }
+    h2 { background-color: #FFB8B8; color: #000000; border-bottom: 1.5px dashed #7C3AED; }
+  </style>
+</head>
+
+<body>
+  <header>
+    <img src="studentsquarelogo.png" alt="The Student Square logo" height="60">
+    <h1>
+      <span class="text-dark">The</span>
+      <span class="text-purple">Student</span>
+      <span class="text-pink">Square</span>
+    </h1>
+  </header>
+  <nav style="margin-bottom: 40px;">
+    <a href="index.html">Home</a>
+    <a href="buytickets.html" class="btn">Buy Tickets</a>
+    <a href="aboutus.html">About Us</a>
+  </nav>
+
+  <h2 style="text-align: center;"><b>Your Campus - Your Events</b></h2>
+
+  <!-- Slideshow container -->
+  <div style="text-align: center; margin-top: 40px;">
+    <div id="slideshow">
+      <img id="slide" src="event1.png" alt="Slide 1" height="400" width="1000" style="border-radius: 20px;">
+    </div>
+    <!-- Back and forward buttons -->
+    <button onclick="changeSlide(-1)" style="
+      background-color: #7C3AED;
+      color: white;
+      border: none;
+      padding: 10px 24px;
+      border-radius: 8px;
+      font-family: 'Inter', sans-serif;
+      font-size: 15px;
+      margin-top: 16px;
+      margin-right: 8px;
+      cursor: pointer;">
+      &#8592; Back
+    </button>
+    <button onclick="changeSlide(1)" style="
+      background-color: #FF6B6B;
+      color: white;
+      border: none;
+      padding: 10px 24px;
+      border-radius: 8px;
+      font-family: 'Inter', sans-serif;
+      font-size: 15px;
+      margin-top: 16px;
+      cursor: pointer;">
+      Next &#8594;
+    </button>
+  </div>
+
+  <script>
+    const slides = ["event1.png", "college.png", "event2.png"];
+    let current = 0;
+    function changeSlide(direction) {
+      current += direction;
+      if (current < 0) current = slides.length - 1;
+      if (current >= slides.length) current = 0;
+      document.getElementById("slide").src = slides[current];
+    }
+    setInterval(() => changeSlide(1), 3000);
+  </script>
+
+  <h2 style="margin-top: 30px; margin-bottom: 30px; text-align: center;">Every Student. Every Event. Every Time.</h2>
+
+  <p style="text-align: center; font-family: 'Inter', sans-serif; font-size: 16px;">
+    Welcome to The Student Square - the ultimate hub for campus life! Whether you're looking for the high-energy pulse of an
+    <br>
+    exciting college party, the sophisticated vibes of a formal gala, or a chill local mixer to meet new people, we've
+    <br>
+    got your social calendar covered. Our platform is built by students, for students, making it easier than ever to discover what's
+    <br>
+    happening around you and secure your spot in seconds. Don't just hear about the night of the year the next morning—grab
+    <br>
+    your tickets, round up your friends, and start making the memories that define your college experience.
+  </p>
+
+<h2 style="margin-top: 30px; margin-bottom: 30px; text-align: center;">Featured Event</h2>
+
+<div style="background-color: #ffffff; border-radius: 16px; max-width: 700px; margin: 0 auto 40px; padding: 30px; box-shadow: 0 4px 12px rgba(124, 58, 237, 0.15); font-family: 'Inter', sans-serif;">
+  <img src="band.png" alt="Battle of the Bands" style="width: 100%; height: 220px; object-fit: cover; border-radius: 12px; margin-bottom: 20px;">
+  <span style="background-color: #7C3AED; color: white; font-size: 12px; padding: 4px 12px; border-radius: 20px; text-transform: uppercase; letter-spacing: 0.08em;">Featured</span>
+  <h3 style="font-size: 24px; margin: 12px 0 6px;">Battle of the Bands</h3>
+  <p style="color: #555; font-size: 14px; margin-bottom: 16px;">
+    Saturday, May 2nd &nbsp;|&nbsp; College Theatre &nbsp;|&nbsp; €23
+  </p>
+  <p style="font-size: 15px; line-height: 1.7; color: #333; margin-bottom: 20px;">
+    Don't miss the biggest night on the college music calendar. Six bands go head to head for the title of Crestwood's best act — expect incredible performances, a buzzing crowd, and a night you won't forget. Grab your tickets before they sell out.
+  </p>
+ <a href="buytickets.html" class="btn-featured">Get Tickets</a>
+</div>
+
+  <footer style="text-align: left; margin-top: 40px; background-color: #FFFFFF">
+    <img src="studentsquarelogo.png" alt="The Student Square logo" height="60">
+  </footer>
+
+</body>
+</html>
